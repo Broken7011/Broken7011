@@ -15,7 +15,7 @@ Focused on performance ⚡ reliability 🛡️ and clean system design.
 ## 🧠 Core Expertise
 
 - ⚙️ Golang, Python, NextJS
-- 🧩 Microservices & Distributed Systems
+- 🧩 Microservices & Backend Systems
 - 📦 Event-Driven Architecture (Kafka, RabbitMQ)
 - 🔐 Authentication & Authorization (JWT, OAuth2)
 - 🗃️ PostgreSQL, MySQL, Redis, GraphQL
