@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Rish</h1>
-<h3 align="center">🚀 Backend Engineer · Cloud & DevOps</h3>
+<h3 align="center">🚀 Software Engineer · Cloud & DevOps</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&center=true&vCenter=true&width=950&lines=Golang+Microservices+%7C+Backend+Engineering;Kafka+%7C+Event-Driven+Architecture;Kubernetes+%7C+Cloud-Native+Platforms;Building+Scalable+Production+Systems" alt="typing banner"/>
