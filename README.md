@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Rishabh Gulati</h1>
-<h3 align="center">🚀 Backend & Platform Engineer · Distributed Systems · Cloud & DevOps</h3>
+<h3 align="center">🚀 Backend Engineer · Cloud & DevOps</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&center=true&vCenter=true&width=950&lines=Golang+Microservices+%7C+Distributed+Systems;Kafka+%7C+Event-Driven+Architecture;Kubernetes+%7C+Cloud-Native+Platforms;Building+Scalable+Production+Systems" alt="typing banner"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&center=true&vCenter=true&width=950&lines=Golang+Microservices+%7C+Backend Engineering;Kafka+%7C+Event-Driven+Architecture;Kubernetes+%7C+Cloud-Native+Platforms;Building+Scalable+Production+Systems" alt="typing banner"/>
 </p>
 
 <h4 align="center">
-I design and build scalable backend systems using <b>Golang</b> and cloud-native architecture.<br/>
+I design and build scalable backend systems using <b>Golang</b>,<b>Python</b>,<b>NextJS</b> and cloud-native architecture.<br/>
 Focused on performance ⚡ reliability 🛡️ and clean system design.
 </h4>
 
@@ -14,11 +14,11 @@ Focused on performance ⚡ reliability 🛡️ and clean system design.
 
 ## 🧠 Core Expertise
 
-- ⚙️ Golang, Python
+- ⚙️ Golang, Python, NextJS
 - 🧩 Microservices & Distributed Systems
 - 📦 Event-Driven Architecture (Kafka, RabbitMQ)
 - 🔐 Authentication & Authorization (JWT, OAuth2)
-- 🗃️ PostgreSQL, MySQL, Redis
+- 🗃️ PostgreSQL, MySQL, Redis, GraphQL
 - 🐳 Docker, Kubernetes & Platform Engineering
 - ☁️ AWS, Azure, GCP
 - 🚀 CI/CD, Infrastructure as Code & DevOps Automation
@@ -71,25 +71,6 @@ Focused on performance ⚡ reliability 🛡️ and clean system design.
 </td>
 </tr>
 </table>
-
----
-
-## 🏗️ What I Build
-
-- High-throughput microservices in Golang
-- Event-driven distributed systems (Kafka-based)
-- Cloud-native backend platforms on Kubernetes
-- Scalable APIs & real-time data processing systems
-- Production-ready infrastructure with CI/CD pipelines
-- Backend systems powering analytics & AI workflows
-
----
-
-## 🚀 Featured Projects (Coming Soon)
-
-- ⚡ Real-Time Event Processing Platform (Kafka + Golang + Next.js)
-- ⚙️ Kubernetes Operator for Distributed Workflows
-- 🚀 Distributed Job Processing System with gRPC & Queues
 
 ---
 
