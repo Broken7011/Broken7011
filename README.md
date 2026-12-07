@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Rishabh Gulati</h1>
+<h1 align="center">Hi 👋, I'm Rish</h1>
 <h3 align="center">🚀 Backend Engineer · Cloud & DevOps</h3>
 
 <p align="center">
