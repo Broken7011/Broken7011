@@ -41,7 +41,7 @@ Focused on performance ⚡ reliability 🛡️ and clean system design.
 <td align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="50"/>
   <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" width="50"/>
-  <img src="https://upload.vectorlogo.zone/logos/tiangolo_fastapi/images/e8823ac9-34a3-43ab-bb70-6b1625dd06c8.svg" width="50"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="50"/>
 </td>
 
 <td align="center">
@@ -65,7 +65,6 @@ Focused on performance ⚡ reliability 🛡️ and clean system design.
 </td>
 
 <td align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="50"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="50"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" width="50"/>
 </td>
