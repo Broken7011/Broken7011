@@ -6,7 +6,7 @@
 </p>
 
 <h4 align="center">
-I design and build scalable backend systems using <b>Golang</b>,<b>Python</b>,<b>NextJS</b> and cloud-native architecture.<br/>
+I design and build scalable backend systems using <b>Golang</b>,<b>Python</b>,<b>Typescript</b> and cloud-native architecture.<br/>
 Focused on performance ⚡ reliability 🛡️ and clean system design.
 </h4>
 
@@ -14,7 +14,7 @@ Focused on performance ⚡ reliability 🛡️ and clean system design.
 
 ## 🧠 Core Expertise
 
-- ⚙️ Golang, Python, NextJS
+- ⚙️ Golang, Python, Typescript
 - 🧩 Microservices & Backend Systems
 - 📦 Event-Driven Architecture (Kafka, RabbitMQ)
 - 🔐 Authentication & Authorization (JWT, OAuth2)
