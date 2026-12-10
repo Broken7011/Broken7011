@@ -34,7 +34,6 @@ Focused on performance ⚡ reliability 🛡️ and clean system design.
 <td align="center"><b>Databases</b></td>
 <td align="center"><b>DevOps</b></td>
 <td align="center"><b>Cloud</b></td>
-<td align="center"><b>Frontend (Interfaces)</b></td>
 </tr>
 
 <tr>
